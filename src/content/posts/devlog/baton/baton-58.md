@@ -5,7 +5,7 @@ pubDate: 2026-11-27T10:00:00+09:00
 category: "devlog"
 tags: ["BATON", "Keycloak", "GitHub Actions", "Migration", "pytest", "Working Log"]
 math: false
-draft: true
+draft: false
 ---
 
 > 이 글은 2026-11-26 하루의 기록이다. 개발 서버의 AI 요청 실패 기록을 읽는 것으로 시작했다. 토큰 만료 결함을 고쳐 배포하려 했는데 디스크가 가득 차 배포가 실패했고, 배포한 뒤에는 접수 단계에서 다른 오류가 나왔다. 그 오류를 따라가니 서버 저장소에 테이블 하나가 없었다. 오후에는 CI가 서버 테스트를 돌리지 않고 있었다는 것을 알게 됐다.

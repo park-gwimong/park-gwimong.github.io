@@ -5,7 +5,7 @@ pubDate: 2026-11-27T10:00:00+09:00
 category: "devlog"
 tags: ["repo-cloner", "Git", "Python", "unittest", "CLI", "Working Log"]
 math: false
-draft: true
+draft: false
 ---
 
 > 이 글은 2026-11-26 저녁의 기록이다. 여러 저장소를 한 번에 받아 오고 갱신하는 CLI인 repo-cloner의 코드를 처음부터 끝까지 읽고 개선 목록을 만들었다. 아홉 개 가운데 네 개를 그날 고쳤다. 고르는 기준은 변경 범위가 작고 효과를 바로 잴 수 있는 것이었다.

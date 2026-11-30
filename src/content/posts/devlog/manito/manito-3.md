@@ -5,7 +5,7 @@ pubDate: 2026-11-27T10:00:00+09:00
 category: "devlog"
 tags: ["마니또", "Next.js", "PostgreSQL", "배포", "UX", "Working Log"]
 math: false
-draft: true
+draft: false
 ---
 
 > 이 글은 2026-11-26 하루의 기록이다. 오전에 실제 이벤트가 시작됐다. 그 뒤로 기능 두 개를 넣었다. 매일 미션을 3개 가운데 하나 고르게 했고, `내 임무` 화면에서 챙길 사람의 이름을 기본으로 가렸다. 이날부터 배포의 조건이 하나 늘었다. DB가 유지되어야 한다.
