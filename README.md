@@ -6,7 +6,7 @@
 
 ## Tech Stack
 
-- [Astro](https://astro.build/) 4.x - Static Site Generator
+- [Astro](https://astro.build/) 7.x - Static Site Generator
 - [MathJax](https://www.mathjax.org/) - 수식 렌더링 (frontmatter `math: true`인 글만 로드)
 - [Pagefind](https://pagefind.app/) - 정적 검색 (빌드 후 색인 생성)
 - [Disqus](https://disqus.com/) - 댓글
@@ -53,7 +53,7 @@ npm run preview
 ```
 src/
 ├── content/posts/   # 카테고리별 마크다운 블로그 글
-├── content/config.ts # 콘텐츠 컬렉션 스키마
+├── content.config.ts # 콘텐츠 컬렉션 스키마
 ├── layouts/         # 페이지 레이아웃 (BaseLayout, PostLayout)
 ├── pages/           # 라우트 및 동적 라우트
 ├── components/      # UI 컴포넌트

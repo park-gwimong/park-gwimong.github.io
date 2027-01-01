@@ -13,7 +13,7 @@ function getPostUrl(post: Post): string {
   const year = date.getFullYear();
   const month = String(date.getMonth() + 1).padStart(2, '0');
   const day = String(date.getDate()).padStart(2, '0');
-  const fileSlug = post.slug.split('/').pop();
+  const fileSlug = post.id.split('/').pop();
   return `/${year}/${month}/${day}/${fileSlug}/`;
 }
 
@@ -23,7 +23,7 @@ function formatDate(date: Date): string {
 
 // 링크한 글이 삭제되거나 초안으로 돌아가면 빌드를 실패시켜 깨진 링크를 막는다.
 function pick(slug: string): Post {
-  const post = posts.find(p => p.slug === slug);
+  const post = posts.find(p => p.id === slug);
   if (!post) throw new Error(`about.astro: published post not found: ${slug}`);
   return post;
 }
