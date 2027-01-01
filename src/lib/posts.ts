@@ -13,7 +13,7 @@ export function getPostUrl(post: Post): string {
   const year = date.getFullYear();
   const month = String(date.getMonth() + 1).padStart(2, '0');
   const day = String(date.getDate()).padStart(2, '0');
-  const fileSlug = post.slug.split('/').pop();
+  const fileSlug = post.id.split('/').pop();
   return `/${year}/${month}/${day}/${fileSlug}/`;
 }
 
@@ -53,7 +53,7 @@ const SERIES_TITLES: Record<string, string> = {
 };
 
 export function getSeriesKey(post: Post): string | undefined {
-  const parts = post.slug.split('/');
+  const parts = post.id.split('/');
   return parts.length > 2 ? parts[1] : undefined;
 }
 
@@ -67,7 +67,7 @@ export function seriesUrl(key: string): string {
 
 // 파일명 끝의 번호(artifact-transformer-7, baton-48 → 7, 48). 접두사가 바뀌어도 번호는 이어진다.
 function seriesNumber(post: Post): number | undefined {
-  const m = post.slug.match(/-(\d+)$/);
+  const m = post.id.match(/-(\d+)$/);
   return m ? Number(m[1]) : undefined;
 }
 
